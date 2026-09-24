@@ -1,0 +1,14 @@
+d:\TtSDoIS\Laba1\oop\bin\Debug\net10.0\oop.exe
+d:\TtSDoIS\Laba1\oop\bin\Debug\net10.0\oop.deps.json
+d:\TtSDoIS\Laba1\oop\bin\Debug\net10.0\oop.runtimeconfig.json
+d:\TtSDoIS\Laba1\oop\bin\Debug\net10.0\oop.dll
+d:\TtSDoIS\Laba1\oop\bin\Debug\net10.0\oop.pdb
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.GeneratedMSBuildEditorConfig.editorconfig
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.AssemblyInfoInputs.cache
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.AssemblyInfo.cs
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.csproj.CoreCompileInputs.cache
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.dll
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\refint\oop.dll
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.pdb
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\oop.genruntimeconfig.cache
+d:\TtSDoIS\Laba1\oop\obj\Debug\net10.0\ref\oop.dll
