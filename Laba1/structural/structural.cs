@@ -108,7 +108,7 @@ class Program
     /// <summary>
     /// Найти позицию пациента по номеру талона.
     /// </summary>
-    /// <returns>0-based индекс в списке или -1, если пациент не найден.</returns>
+    /// <returns>0 индекс в списке или -1, если пациент не найден.</returns>
     static int FindPosition(List<Patient> queue, string ticketNumber)
     {
         for (int i = 0; i < queue.Count; i++)
