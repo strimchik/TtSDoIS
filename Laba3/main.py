@@ -1,4 +1,3 @@
-# main.py
 from collections import deque
 
 
